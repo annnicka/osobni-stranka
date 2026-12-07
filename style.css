@@ -6,6 +6,8 @@ body {
   padding: 1rem;
   max-width: 60rem;
   margin-inline: auto;
+  background-color: var(--bg, transparent);
+  color: var(--text, inherit);
 }
 :root {
   color-scheme: light dark;   
