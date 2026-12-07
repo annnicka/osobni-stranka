@@ -1,3 +1,12 @@
+body {
+  font-family: sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+  padding: 1rem;
+  max-width: 60rem;
+  margin-inline: auto;
+}
 :root {
   color-scheme: light dark;   
   --text: #1a1a1a;
@@ -7,27 +16,23 @@
   --focus: #0b57d0;
 }
 
-body {
-  font-family: sans-serif;
-  font-size: 1rem;
-  line-height: 1.6;
-  margin: 0;
-  padding: 1rem;
-  max-width: 60rem;
-  margin-inline: auto;
-  background: var(--bg);
-  color: var(--text);
-}
-
 .card {
   background: var(--card);
   border: 0.0625rem solid var(--border);
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-0.25rem);
 }
 
-a {
-  color: var(--link);
-}
 
+ *, *::before,
+  *::after {
+      animation: none !important;
+    scroll-behavior: auto !important;
+    background-image: none !important;
+    transition: none !important;
+  }
 
 h1 {
   font-size: 1.75rem;
@@ -36,7 +41,15 @@ h1 {
 main {
   padding: 2rem;
 }
+a {
+  color: var(--link);
+  text-decoration: underline;
+  transition: color 0.3s;
+}
 
+a:hover {
+  text-decoration: underline;
+}
 nav ul {
   list-style: none;
   margin: 0;
@@ -98,24 +111,21 @@ article img {
 
 th,
 td {
-  
+  border: 0.0625rem solid #000000;
   padding: 0.5rem;
   text-align: left;
-  border: 0.0625rem solid var(--border);
 }
 :focus-visible {
   outline: 0.1875rem solid #0000ee;
   outline-offset: 0.125rem;
-  utline-color: var(--focus);
 }
 .skip-link {
   position: absolute;
   left: 0.5rem;
   top: -4rem;
+  background: #ffffff;
   padding: 0.5rem;
   z-index: 100;
-  background: var(--card);
-  color: var(--text);
 }
 
 .skip-link:focus,
@@ -130,16 +140,33 @@ td {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+  
+    --bg: #121212;
+    --text: #f0f0f0;
+    --card: #1e1e1e;
+    --link: #9ecbff;
+    --border: #8a8a8a;
+    --focus: #ffd166;
   }
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+
+  :root {
+    --bg: #ffffff;
+    --text: #000000;
+    --card: #ffffff;
+    --link: #0000cc;
+    --border: #000000;
+  }
 }
 
+  
+
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
@@ -148,4 +175,13 @@ td {
 
 @media (forced-colors: active) {
   /* TODO */
+}
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg: #000000;
+    --text: #ffffff;
+    --card: #000000;
+    --link: #8ab4ff;
+    --border: #ffffff;
+  }
 }
