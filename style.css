@@ -7,9 +7,39 @@ body {
   max-width: 60rem;
   margin-inline: auto;
 }
+/* Všechny obrázky se přizpůsobí šířce */
 img {
   max-width: 100%;
   height: auto;
+  display: block;
+}
+
+/* Projekty: na telefonu pod sebou */
+#projekty {
+  display: grid;
+  gap: 1rem;
+}
+
+/* Nadpis "Projekty" zabere celou šířku nad kartami */
+#projekty h2 {
+  grid-column: 1 / -1;
+}
+
+/* Tablet: dva sloupce */
+@media (min-width: 40em) {
+  #projekty {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+article img {
+  max-width: 20rem;
+}
+
+/* Počítač: tři sloupce */
+@media (min-width: 60em) {
+  #projekty {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 table {
   border-collapse: collapse;
@@ -31,13 +61,7 @@ td {
   background: #ffffff;
   padding: 0.5rem;
 }
-@media (min-width: 40em) {
-  /* TODO */
-}
 
-@media (min-width: 60em) {
-  /* TODO */
-}
 
 @media (min-width: 80em) {
   /* TODO */
