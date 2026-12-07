@@ -6,6 +6,8 @@ body {
   padding: 1rem;
   max-width: 60rem;
   margin-inline: auto;
+  background-color: var(--bg, transparent);
+  color: var(--text, inherit);
 }
 :root {
   color-scheme: light dark;   
@@ -139,7 +141,9 @@ td {
 
 
 @media (min-width: 80em) {
-  /* TODO */
+   body {
+    max-width: 68rem;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
@@ -178,7 +182,10 @@ td {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+   .card {
+    background-color: var(--card);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
