@@ -1,9 +1,8 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="cs">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" -->
   <meta name="color-scheme" content="light dark">
   <title>Anna Nováková – osobní stránka</title>
   <link rel="stylesheet" href="style.css">
@@ -13,7 +12,7 @@
 
   <header class="site-header">
     <h1>Anna Nováková</h1>
-    <p>Positive mindset is the best mindset</p>
+    <p lang="en">Positive mindset is the best mindset</p>
     <nav aria-label="Hlavní navigace">
       <ul>
         <li><a href="#o-mne">O mně</a></li>
@@ -28,59 +27,62 @@
 
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
-      <img src ="img/favicon.jpg" alt = "kvetina">
-      
-      
-      <p>Jmenuji se Anna Nováková a je mi 17 let. Studuji 3. ročník střední školy - obor IT. <br>
-        Ráda trávím čas s kamarády a čtu fantasy knihy.
-      </p>
+      <img src="img/favicon.jpg" alt="Fotografie Anny Novákové" width="200" height="200">
+      <p>Jmenuji se Anna Nováková a je mi 17 let. Studuji 3. ročník střední školy – obor IT.</p>
+      <p>Ráda trávím čas s kamarády a čtu fantasy knihy. Ve volném čase se učím tvořit webové stránky a zlepšuji se v programování.</p>
+      <p>Věřím, že pozornost je nejcennější dar, který můžeme druhým lidem dát.</p>
     </section>
 
     <section id="projekty" aria-labelledby="projekty-nadpis">
       <h2 id="projekty-nadpis">Projekty</h2>
-      <!-- TODO: alespoň tři položky, každá s obrázkem. Zkopírujte celý prvek article a upravte ho. -->
       <article class="card">
-        <h3>Cafe webová stránka</h3>
-        <img src ="img/cafe.png" alt = "fotografie webu cafe">
-        <p> moje první webová stránka kavárny
-
-        </p>
+        <h3>Cafe – webová stránka</h3>
+        <img src="img/cafe.png" alt="Úvodní stránka webu kavárny s nabídkou nápojů" width="800" height="450">
+        <p>Moje první webová stránka kavárny. Cvičila jsem na ní základní strukturu HTML a jednoduché stylování.</p>
       </article>
       <article class="card">
-        <h3>Chata webová stránka</h3>
-        <img src ="img/chata.png" alt = "fotografie webu chata">
-        <p>responzivni webová stránka chaty</p>
+        <h3>Chata – webová stránka</h3>
+        <img src="img/chata.png" alt="Webová stránka horské chaty s fotografií a popisem ubytování" width="800" height="450">
+        <p>Responzivní webová stránka chaty, která se přizpůsobuje různým velikostem obrazovky.</p>
       </article>
       <article class="card">
-        <h3>Unity hr</h3>
-        <img src ="img/hra.jpeg" alt = "hra">
-        <p>hra v unity hledání rozdílů</p>
+        <h3>Hra v Unity – hledej rozdíly</h3>
+        <img src="img/hra.jpeg" alt="Obrazovka hry v Unity, kde hráč hledá rozdíly mezi dvěma obrázky" width="800" height="450">
+        <p>Jednoduchá hra vytvořená v Unity, ve které hráč hledá rozdíly mezi obrázky.</p>
       </article>
-      
     </section>
 
     <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
       <h2 id="dovednosti-nadpis">Dovednosti</h2>
       <table>
-        <caption>Moje dovednosti</caption>
+        <caption>Přehled mých dovedností</caption>
         <thead>
           <tr>
             <th scope="col">Dovednost</th>
             <th scope="col">Úroveň</th>
+            <th scope="col">Poznámka</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <th scope="row">Angličtina</th>
-            <td> pokročilý</td>
+            <td>Pokročilý</td>
+            <td>Každodenní čtení a komunikace</td>
           </tr>
           <tr>
             <th scope="row">Java</th>
             <td>Začátečník</td>
+            <td>Školní projekty</td>
           </tr>
           <tr>
-            <th scope="row">HTML</th>
+            <th scope="row">HTML a CSS</th>
             <td>Začátečník</td>
+            <td>Tvorba osobních webových stránek</td>
+          </tr>
+          <tr>
+            <th scope="row">Unity</th>
+            <td>Začátečník</td>
+            <td>Jednoduchá 2D hra</td>
           </tr>
         </tbody>
       </table>
@@ -89,15 +91,15 @@
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
       <h2 id="kontakt-nadpis">Kontakt</h2>
       <address>
-      
-        <p>E-mail: <a href="andulka.defova@gmail.com">email</a></p>
+        <p>E-mail: <a href="mailto:andulka.defova@gmail.com">andulka.defova@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/annnicka">profil annnicka na GitHubu</a></p>
       </address>
     </section>
 
   </main>
 
   <footer>
-    <p>©2026 Anna Nováková</p>
+    <p>© 2026 Anna Nováková</p>
   </footer>
 </body>
 </html>
