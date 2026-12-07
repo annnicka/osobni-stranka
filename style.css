@@ -1,3 +1,36 @@
+body {
+  font-family: sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+  padding: 1rem;
+  max-width: 60rem;
+  margin-inline: auto;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+table {
+  border-collapse: collapse;
+}
+th,
+td {
+  border: 0.0625rem solid #000000;
+  padding: 0.5rem;
+  text-align: left;
+}
+:focus-visible {
+  outline: 0.1875rem solid #0000ee;
+  outline-offset: 0.125rem;
+}
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -4rem;
+  background: #ffffff;
+  padding: 0.5rem;
+}
 @media (min-width: 40em) {
   /* TODO */
 }
