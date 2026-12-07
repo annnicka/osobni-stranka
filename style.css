@@ -11,7 +11,8 @@ body {
   color-scheme: light dark;   
   --text: #1a1a1a;
   --card: #f3f3f3;
-  --link: #a42258;
+
+  --link: #3522a4;
   --border: #767676;
   --focus: #0b57d0;
 }
