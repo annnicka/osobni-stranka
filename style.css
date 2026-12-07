@@ -17,6 +17,8 @@ body {
 }
 
 .card {
+  background-color: color-mix(in srgb, var(--card) 70%, transparent);
+  backdrop-filter: blur(0.5rem);
   background: var(--card);
   border: 0.0625rem solid var(--border);
   transition: transform 0.3s;
