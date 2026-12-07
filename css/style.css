@@ -51,6 +51,20 @@ a {
   text-decoration: underline;
   transition: color 0.3s;
 }
+article.card {
+  min-width: 0;
+  overflow: hidden;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+#projekty img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.25rem;
+}
 
 a:hover {
   text-decoration: underline;
