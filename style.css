@@ -141,7 +141,9 @@ td {
 
 
 @media (min-width: 80em) {
-  /* TODO */
+   body {
+    max-width: 68rem;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
@@ -180,7 +182,10 @@ td {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+   .card {
+    background-color: var(--card);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
